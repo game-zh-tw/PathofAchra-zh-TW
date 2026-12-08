@@ -44,7 +44,7 @@
 
 - 壓縮檔裡沒有任何 exe 或 dll，只有 PowerShell 腳本（純文字，可直接打開檢查）和資料檔
 - 安裝程式不連網，只讀寫遊戲資料夾裡的 `PathofAchra.pck` 和它的備份
-- [VirusTotal 掃描結果](https://www.virustotal.com/gui/file/c9895ac5860ab263c644654a4e2a974f87261fde615cb46aa3de675a1f415453)：待更新
+- [VirusTotal 掃描結果](https://www.virustotal.com/gui/file/c9895ac5860ab263c644654a4e2a974f87261fde615cb46aa3de675a1f415453)：65 家防毒軟體皆未偵測（0/65）
 - 附有下方的 SHA-256 雜湊值，可確認檔案沒被修改過
 
 ## 常見問題
