@@ -5,7 +5,7 @@
 - 介面、能力、裝備、狀態、敵人、盟友、祈禱、戰鬥訊息、詩句都已翻成中文
 - 解壓縮後執行 `安裝中文化.bat` 就好，只用 Windows 內建的 PowerShell，不用另外安裝程式
 - 適用 **PC 版 1.4.4**（`PathofAchra.pck` MD5 `206ebd0e2196c2d0dae4b76627947014`），版本不符時安裝程式會停下來，不改任何檔案
-- 附中文攻略：[名詞解說與攻略](docs/攻略.md)（[線上版](https://claude.ai/artifact/MRVwbhgbpskSeW4NAPfXg4)）
+- 附中文攻略：[名詞解說與攻略](docs/攻略.md)
 
 ## 下載
 
@@ -44,7 +44,7 @@
 
 - 壓縮檔裡沒有任何 exe 或 dll，只有 PowerShell 腳本（純文字，可直接打開檢查）和資料檔
 - 安裝程式不連網，只讀寫遊戲資料夾裡的 `PathofAchra.pck` 和它的備份
-- [VirusTotal 掃描結果](https://www.virustotal.com/gui/file/86ae45c16b39bfe9df151300b9db388cf3fb1a500332e69b72bce0ca61a29d58)：待更新
+- [VirusTotal 掃描結果](https://www.virustotal.com/gui/file/c9895ac5860ab263c644654a4e2a974f87261fde615cb46aa3de675a1f415453)：待更新
 - 附有下方的 SHA-256 雜湊值，可確認檔案沒被修改過
 
 ## 常見問題
@@ -69,4 +69,4 @@ Steam 更新或驗證檔案會把遊戲換回英文。版本沒變的話，再�
 
 | 檔案 | SHA-256 |
 |---|---|
-| `PathofAchra_zh-TW_v1.0.0.zip` | `86ae45c16b39bfe9df151300b9db388cf3fb1a500332e69b72bce0ca61a29d58` |
+| `PathofAchra_zh-TW_v1.0.0.zip` | `c9895ac5860ab263c644654a4e2a974f87261fde615cb46aa3de675a1f415453` |
