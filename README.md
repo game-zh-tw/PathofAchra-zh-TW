@@ -1,4 +1,4 @@
-# 《阿赫拉之路》繁體中文化
+# 《阿克拉之路》繁體中文化
 
 **Path of Achra** 的非官方繁體中文化，和原作者無關。
 
@@ -44,7 +44,7 @@
 
 - 壓縮檔裡沒有任何 exe 或 dll，只有 PowerShell 腳本（純文字，可直接打開檢查）和資料檔
 - 安裝程式不連網，只讀寫遊戲資料夾裡的 `PathofAchra.pck` 和它的備份
-- [VirusTotal 掃描結果](https://www.virustotal.com/gui/file/dabf541dc05cecf5a3e224cb1ae095bdfed52089ac248b959d96442829e96137)：65 家防毒軟體皆未偵測（0/65）
+- [VirusTotal 掃描結果](https://www.virustotal.com/gui/file/86ae45c16b39bfe9df151300b9db388cf3fb1a500332e69b72bce0ca61a29d58)：待更新
 - 附有下方的 SHA-256 雜湊值，可確認檔案沒被修改過
 
 ## 常見問題
@@ -69,4 +69,4 @@ Steam 更新或驗證檔案會把遊戲換回英文。版本沒變的話，再�
 
 | 檔案 | SHA-256 |
 |---|---|
-| `PathofAchra_zh-TW_v1.0.0.zip` | `dabf541dc05cecf5a3e224cb1ae095bdfed52089ac248b959d96442829e96137` |
+| `PathofAchra_zh-TW_v1.0.0.zip` | `86ae45c16b39bfe9df151300b9db388cf3fb1a500332e69b72bce0ca61a29d58` |
